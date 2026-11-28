@@ -1,0 +1,38 @@
+fecha,formato,id,coleccion,titulo,nota,estado
+2027-01-11,Largo 16:9,MUS-02,MUSIC,El baile de los dinosaurios,Piloto 1,Idea
+2027-01-13,Short 9:16,MUS-02,MUSIC,El baile de los dinosaurios — momento 1,derivado,Idea
+2027-01-15,Short 9:16,MUS-02,MUSIC,El baile de los dinosaurios — momento 2,derivado,Idea
+2027-01-18,Largo 16:9,ADV-01,ADVENTURES,Lumi y la estrella perdida,Piloto 2,Idea
+2027-01-20,Short 9:16,ADV-01,ADVENTURES,Lumi y la estrella perdida — momento 1,derivado,Idea
+2027-01-22,Short 9:16,ADV-01,ADVENTURES,Lumi y la estrella perdida — momento 2,derivado,Idea
+2027-01-25,Largo 16:9,DRM-01,DREAMS,Lumi y el tren de los sueños,Piloto 3,Idea
+2027-01-27,Short 9:16,DRM-01,DREAMS,Lumi y el tren de los sueños — momento 1,derivado,Idea
+2027-01-29,Short 9:16,DRM-01,DREAMS,Lumi y el tren de los sueños — momento 2,derivado,Idea
+2027-02-01,Largo 16:9,MUS-07,MUSIC,Vamos a lavarnos los dientes,,Idea
+2027-02-03,Short 9:16,MUS-07,MUSIC,Vamos a lavarnos los dientes — momento 1,derivado,Idea
+2027-02-05,Short 9:16,MUS-07,MUSIC,Vamos a lavarnos los dientes — momento 2,derivado,Idea
+2027-02-08,Largo 16:9,MUS-01,MUSIC,El mundo de Lumi,,Idea
+2027-02-10,Short 9:16,MUS-01,MUSIC,El mundo de Lumi — momento 1,derivado,Idea
+2027-02-12,Short 9:16,MUS-01,MUSIC,El mundo de Lumi — momento 2,derivado,Idea
+2027-02-15,Largo 16:9,DRM-02,DREAMS,Nuba cuenta estrellas,,Idea
+2027-02-17,Short 9:16,DRM-02,DREAMS,Nuba cuenta estrellas — momento 1,derivado,Idea
+2027-02-19,Short 9:16,DRM-02,DREAMS,Nuba cuenta estrellas — momento 2,derivado,Idea
+2027-02-22,Largo 16:9,MUS-03,MUSIC,Los colores del arcoíris,,Idea
+2027-02-24,Short 9:16,MUS-03,MUSIC,Los colores del arcoíris — momento 1,derivado,Idea
+2027-02-26,Short 9:16,MUS-03,MUSIC,Los colores del arcoíris — momento 2,derivado,Idea
+2027-03-01,Largo 16:9,ADV-04,ADVENTURES,El invento que no funcionaba,,Idea
+2027-03-03,Short 9:16,ADV-04,ADVENTURES,El invento que no funcionaba — momento 1,derivado,Idea
+2027-03-05,Short 9:16,ADV-04,ADVENTURES,El invento que no funcionaba — momento 2,derivado,Idea
+2027-03-08,Largo 16:9,MUS-04,MUSIC,El tren de los números,,Idea
+2027-03-10,Short 9:16,MUS-04,MUSIC,El tren de los números — momento 1,derivado,Idea
+2027-03-12,Short 9:16,MUS-04,MUSIC,El tren de los números — momento 2,derivado,Idea
+2027-03-15,Largo 16:9,DRM-03,DREAMS,La nube que no podía dormir,,Idea
+2027-03-17,Short 9:16,DRM-03,DREAMS,La nube que no podía dormir — momento 1,derivado,Idea
+2027-03-19,Short 9:16,DRM-03,DREAMS,La nube que no podía dormir — momento 2,derivado,Idea
+2027-02-14,Estacional,,,Amistad (San Valentín familiar): «Amigos para siempre» (canción 14),publicar 3–4 semanas antes de la fecha,Planificado
+2027-03-20,Estacional,,,Primavera: «El jardín de las flores» (12),publicar 3–4 semanas antes de la fecha,Planificado
+2027-06-21,Estacional,,,Verano: «La aventura del océano» (13) / «Las cuatro estaciones» (15),publicar 3–4 semanas antes de la fecha,Planificado
+2027-08-20,Estacional,,,"Vuelta al cole: rutinas, «El reloj musical se paró»",publicar 3–4 semanas antes de la fecha,Planificado
+2027-09-25,Estacional,,,"Otoño + Halloween amable (publicar a finales de septiembre): disfraces sin miedo, «El pequeño dragón» (16)",publicar 3–4 semanas antes de la fecha,Planificado
+2027-11-05,Estacional,,,Navidad (publicar a primeros de noviembre): especial de invierno en el Valle,publicar 3–4 semanas antes de la fecha,Planificado
+cualquiera,Estacional,,,Cumpleaños: «La gran fiesta de Lumi» (20) — evergreen,publicar 3–4 semanas antes de la fecha,Planificado

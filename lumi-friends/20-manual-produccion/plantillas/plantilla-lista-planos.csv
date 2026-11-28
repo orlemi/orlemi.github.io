@@ -1,0 +1,2 @@
+plano_n,id,seccion,tc_in,tc_out,dur_s,plano,camara,posiciones_accion,audio,expresiones,fotograma_inicial,fotograma_final,sfx,luz,escenario,transicion,prompt_img_ini,prompt_img_fin,prompt_anim
+1,LF_XXX_SH001,Sección,0:00,0:04,4,Plano general,Fija,"Posiciones y acción","Audio","Expresiones","Fotograma inicial","Fotograma final",SFX,"Luz","Escenario",Corte,,,
