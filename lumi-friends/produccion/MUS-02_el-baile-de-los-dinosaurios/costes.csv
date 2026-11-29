@@ -1,2 +1,4 @@
 fecha,id,herramienta,creditos,eur,horas,regeneraciones,nota
 2026-11-29,MUS-02,Canva IA (imagen),1,0,0.2,0,"IRM Lumi v01 (MAHcSL-F3AA); Nuba, Bombo y Pixel rechazadas por cuota agotada, sin coste"
+2026-11-29,MUS-02,"vidIQ (imagen, GPT Image 2.6)",88,0,0.5,0,"IRM borrador v01 de Lumi, Nuba, Bombo y Pixel (1 imagen cada una). Créditos del plan; precio del plan no registrado"
+2026-11-29,MUS-02,vidIQ (música),25,0,0.3,0,Maqueta LF_MUS_02_MAQUETA_SH000_v01.mp3 (2:59). Quedan 37 de 150 créditos; se renuevan el 16-12-2026
