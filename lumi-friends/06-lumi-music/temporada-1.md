@@ -32,8 +32,8 @@
 - **Complejidad:** Media · **Coste estimado:** 24 € · **Potencial comercial:** Muy alto: dinosaurios + baile = búsqueda estable y Shorts
 - **Palabras clave:** canción de dinosaurios, baile infantil, canciones para bailar niños
 - **Adaptación internacional:** EN «The Dino Dance», alta prioridad
-- **Títulos (3 alternativas):** 1) El baile de los dinosaurios 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Canción de dinosaurios – ¡El baile de los dinosaurios! | Lumi & Friends · 3) El baile de los dinosaurios | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Canción de dinosaurios: 3 pasos para bailar 🦕 · 2) El baile de los dinosaurios – Canción para niños · 3) Baila como un dinosaurio – Canción infantil
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¡A BAILAR!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-01 · El mundo de Lumi
@@ -50,8 +50,8 @@
 - **Complejidad:** Media · **Coste estimado:** 22 € · **Potencial comercial:** Alto: himno de marca, tráiler, licencias
 - **Palabras clave:** canción lumi and friends, canciones infantiles amistad, canción presentación personajes
 - **Adaptación internacional:** Adaptar en EN «Lumi's World» y PT «O mundo do Lumi»
-- **Títulos (3 alternativas):** 1) El mundo de Lumi 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Canción lumi and friends – ¡El mundo de Lumi! | Lumi & Friends · 3) El mundo de Lumi | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Canción de la amistad: El mundo de Lumi 🦊 · 2) El mundo de Lumi y sus 3 amigos – Canción infantil · 3) Conoce a Lumi, Nuba, Bombo y Pixel 🎵
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¡HOLA, AMIGOS!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-07 · Vamos a lavarnos los dientes
@@ -68,8 +68,8 @@
 - **Complejidad:** Baja · **Coste estimado:** 16 € · **Potencial comercial:** Muy alto: rutina diaria, repetición diaria
 - **Palabras clave:** canción para lavarse los dientes, cepillarse dientes 2 minutos
 - **Adaptación internacional:** EN «Brush Your Teeth with Bombo» (2 min)
-- **Títulos (3 alternativas):** 1) Vamos a lavarnos los dientes 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Canción para lavarse los dientes – ¡Vamos a lavarnos los dientes! | Lumi & Friends · 3) Vamos a lavarnos los dientes | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Canción para lavarse los dientes (2 minutos) 🪥 · 2) A lavarnos los dientes con Bombo – 2 minutos · 3) Cepillarse los dientes: canción de 2 minutos
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¡RAS, RAS!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-03 · Los colores del arcoíris
@@ -86,8 +86,8 @@
 - **Complejidad:** Baja · **Coste estimado:** 18 € · **Potencial comercial:** Alto: búsqueda educativa estable
 - **Palabras clave:** canción de los colores, colores del arcoíris para niños
 - **Adaptación internacional:** EN/PT; se puede usar en aulas
-- **Títulos (3 alternativas):** 1) Los colores del arcoíris 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Canción de los colores – ¡Los colores del arcoíris! | Lumi & Friends · 3) Los colores del arcoíris | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Canción de los colores: los 7 del arcoíris 🌈 · 2) Aprende los 7 colores del arcoíris – Canción · 3) Los colores del arcoíris con Lumi y Nuba
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¿Y EL ROJO?». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-04 · El tren de los números
@@ -104,8 +104,8 @@
 - **Complejidad:** Media · **Coste estimado:** 22 € · **Potencial comercial:** Alto: números 1–10, educadores
 - **Palabras clave:** canción de los números, contar del 1 al 10, tren infantil
 - **Adaptación internacional:** EN «The Number Train»
-- **Títulos (3 alternativas):** 1) El tren de los números 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Canción de los números – ¡El tren de los números! | Lumi & Friends · 3) El tren de los números | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Canción de los números del 1 al 10 🚂 · 2) El tren de los números: cuenta hasta 10 · 3) Contar del 1 al 10 en tren – Canción infantil
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¡SUBE AL TREN!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-09 · La canción de las emociones
@@ -122,8 +122,8 @@
 - **Complejidad:** Media · **Coste estimado:** 22 € · **Potencial comercial:** Muy alto: educadores, emociones
 - **Palabras clave:** canción de las emociones, emociones para niños, educación emocional
 - **Adaptación internacional:** Requiere adaptación cuidadosa por idioma
-- **Títulos (3 alternativas):** 1) La canción de las emociones 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Canción de las emociones – ¡La canción de las emociones! | Lumi & Friends · 3) La canción de las emociones | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Canción de las emociones: 5 emociones para niños · 2) ¿Cómo me siento? Canción de las emociones · 3) Alegría, tristeza y calma – Canción infantil
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¿CÓMO TE SIENTES?». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-05 · Animales del bosque
@@ -140,8 +140,8 @@
 - **Complejidad:** Media · **Coste estimado:** 20 € · **Potencial comercial:** Medio-alto: animales y sonidos
 - **Palabras clave:** sonidos de animales del bosque, adivinanzas para niños
 - **Adaptación internacional:** Poco texto: fácil de adaptar
-- **Títulos (3 alternativas):** 1) Animales del bosque 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Sonidos de animales del bosque – ¡Animales del bosque! | Lumi & Friends · 3) Animales del bosque | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Sonidos de animales del bosque: 5 adivinanzas 🦉 · 2) ¿Quién está en el bosque? Canción de animales · 3) Animales del bosque para niños – Canción
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¿QUIÉN SERÁ?». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-08 · El baile de Bombo
@@ -158,8 +158,8 @@
 - **Complejidad:** Baja · **Coste estimado:** 18 € · **Potencial comercial:** Alto: movimiento, Shorts
 - **Palabras clave:** canción para bailar niños, juego congelados, baile infantil
 - **Adaptación internacional:** Instrucciones simples: fácil de adaptar
-- **Títulos (3 alternativas):** 1) El baile de Bombo 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Canción para bailar niños – ¡El baile de Bombo! | Lumi & Friends · 3) El baile de Bombo | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Canción para bailar: el baile de Bombo 🐼 · 2) Baila y… ¡congelados! El juego de Bombo · 3) Mueve el cuerpo con Bombo – Canción infantil
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¡CONGELADOS!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-11 · Pixel y los robots
@@ -176,8 +176,8 @@
 - **Complejidad:** Media · **Coste estimado:** 20 € · **Potencial comercial:** Medio: formas + robots
 - **Palabras clave:** canción de las formas, robots para niños
 - **Adaptación internacional:** EN fácil
-- **Títulos (3 alternativas):** 1) Pixel y los robots 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Canción de las formas – ¡Pixel y los robots! | Lumi & Friends · 3) Pixel y los robots | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Pixel y los robots: canción de las formas 🤖 · 2) Robots de formas – Canción infantil · 3) Bip-bop: baila con Pixel y los robots
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¡BIP-BOP!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-13 · La aventura del océano
@@ -194,8 +194,8 @@
 - **Complejidad:** Media-alta (escenas submarinas) · **Coste estimado:** 24 € · **Potencial comercial:** Alto: océano y cuidado del planeta
 - **Palabras clave:** canción del mar, animales marinos para niños
 - **Adaptación internacional:** EN/PT
-- **Títulos (3 alternativas):** 1) La aventura del océano 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Canción del mar – ¡La aventura del océano! | Lumi & Friends · 3) La aventura del océano | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Canción del mar: 6 animales del océano 🐢 · 2) La aventura del océano – Canción para niños · 3) Animales marinos para niños con Lumi
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¡GLU-GLU!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-17 · La canción de las formas
@@ -212,8 +212,8 @@
 - **Complejidad:** Baja (un solo escenario) · **Coste estimado:** 16 € · **Potencial comercial:** Alto: educativo
 - **Palabras clave:** figuras geométricas para niños, canción de las formas
 - **Adaptación internacional:** EN
-- **Títulos (3 alternativas):** 1) La canción de las formas 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Figuras geométricas para niños – ¡La canción de las formas! | Lumi & Friends · 3) La canción de las formas | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Canción de las formas: círculo, cuadrado y más · 2) 5 formas para construir una casa – Canción · 3) Figuras geométricas para niños – Canción
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¿QUÉ FORMA ES?». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### MUS-18 · Un día de lluvia
@@ -230,5 +230,5 @@
 - **Complejidad:** Baja · **Coste estimado:** 18 € · **Potencial comercial:** Medio: estacional (otoño/invierno)
 - **Palabras clave:** canción de la lluvia, día de lluvia niños, juegos en casa
 - **Adaptación internacional:** EN
-- **Títulos (3 alternativas):** 1) Un día de lluvia 🎵 Canciones Infantiles | LUMI & FRIENDS · 2) Canción de la lluvia – ¡Un día de lluvia! | Lumi & Friends · 3) Un día de lluvia | Canta y baila con Lumi, Nuba, Bombo y Pixel
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Canción de la lluvia: un día de lluvia en casa ☔ · 2) Plic, plac: juegos para un día de lluvia · 3) Un día de lluvia con Lumi y Nuba – Canción
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo naranja/amarillo; texto «¡PLIC, PLAC!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).

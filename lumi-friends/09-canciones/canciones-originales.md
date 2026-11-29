@@ -1,6 +1,6 @@
 # 09 · Canciones originales (20)
 
-> Letras y concepto musical **originales** escritos para LUMI & FRIENDS. Las progresiones armónicas son combinaciones de uso común (no protegibles por sí solas); la identidad está en la melodía, el ritmo, la letra y el arreglo. **Antes de distribuir** cada canción: comprueba que la herramienta usada concede derechos comerciales en tu plan, guarda la prueba (captura + fecha) y no uses nombres de artistas en los prompts.
+> Letras y concepto musical **originales** escritos para Lumi y el Valle Luminoso. Las progresiones armónicas son combinaciones de uso común (no protegibles por sí solas); la identidad está en la melodía, el ritmo, la letra y el arreglo. **Antes de distribuir** cada canción: comprueba que la herramienta usada concede derechos comerciales en tu plan, guarda la prueba (captura + fecha) y no uses nombres de artistas en los prompts.
 
 > Los prompts musicales están en inglés porque las herramientas musicales suelen responder mejor así. Pega **tu letra** en el campo de letra (modo personalizado) para que la canción sea la que hemos escrito.
 

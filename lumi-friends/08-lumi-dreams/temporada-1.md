@@ -26,8 +26,8 @@
 - **Complejidad:** Media (planos largos) · **Coste estimado:** 26 € · **Potencial comercial:** Muy alto: duración y repetición
 - **Palabras clave:** cuento para dormir niños, cuentos relajantes, tren de los sueños
 - **Adaptación internacional:** Narración: doblaje sencillo
-- **Títulos (3 alternativas):** 1) Lumi y el tren de los sueños 🌙 Cuento para Dormir | LUMI DREAMS · 2) Lumi y el tren de los sueños | Cuento Relajante para Niños antes de Dormir · 3) Cuento para dormir niños – Lumi y el tren de los sueños | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Cuento para dormir: el tren de los sueños 🌙 · 2) Lumi y el tren de los sueños – 10 minutos · 3) Cuento relajante para dormir, niños de 3 a 6 años
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; texto «A DORMIR». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### DRM-02 · Nuba cuenta estrellas
@@ -44,8 +44,8 @@
 - **Complejidad:** Baja · **Coste estimado:** 16 € · **Potencial comercial:** Alto
 - **Palabras clave:** contar estrellas para dormir, cuento relajante
 - **Adaptación internacional:** Narración
-- **Títulos (3 alternativas):** 1) Nuba cuenta estrellas 🌙 Cuento para Dormir | LUMI DREAMS · 2) Nuba cuenta estrellas | Cuento Relajante para Niños antes de Dormir · 3) Contar estrellas para dormir – Nuba cuenta estrellas | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Cuento para dormir: contar 10 estrellas ⭐ · 2) Nuba cuenta estrellas – Cuento relajante · 3) Contar estrellas para dormir con Nuba
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; texto «UNA, DOS…». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### DRM-03 · La nube que no podía dormir
@@ -62,8 +62,8 @@
 - **Complejidad:** Baja · **Coste estimado:** 16 € · **Potencial comercial:** Alto
 - **Palabras clave:** respiración para niños, cuento para dormir
 - **Adaptación internacional:** Narración
-- **Títulos (3 alternativas):** 1) La nube que no podía dormir 🌙 Cuento para Dormir | LUMI DREAMS · 2) La nube que no podía dormir | Cuento Relajante para Niños antes de Dormir · 3) Respiración para niños – La nube que no podía dormir | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Cuento para dormir: la nube que no dormía ☁️ · 2) Respirar como las nubes – Cuento relajante · 3) Cuento con respiración para dormir
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; texto «RESPIRA». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### DRM-04 · Bombo y la hamaca de la luna
@@ -80,8 +80,8 @@
 - **Complejidad:** Baja · **Coste estimado:** 14 € · **Potencial comercial:** Alto
 - **Palabras clave:** sonidos para dormir niños, cuento relajante panda
 - **Adaptación internacional:** Casi sin texto
-- **Títulos (3 alternativas):** 1) Bombo y la hamaca de la luna 🌙 Cuento para Dormir | LUMI DREAMS · 2) Bombo y la hamaca de la luna | Cuento Relajante para Niños antes de Dormir · 3) Sonidos para dormir niños – Bombo y la hamaca de la luna | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Cuento para dormir: Bombo y la hamaca 🌙 · 2) Sonidos de la noche para dormir – Cuento · 3) Bombo y la hamaca de la luna – Cuento
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; texto «SHHH…». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### DRM-05 · El océano dormido
@@ -98,8 +98,8 @@
 - **Complejidad:** Media · **Coste estimado:** 22 € · **Potencial comercial:** Alto
 - **Palabras clave:** cuento del mar para dormir, sonidos del océano niños
 - **Adaptación internacional:** Narración
-- **Títulos (3 alternativas):** 1) El océano dormido 🌙 Cuento para Dormir | LUMI DREAMS · 2) El océano dormido | Cuento Relajante para Niños antes de Dormir · 3) Cuento del mar para dormir – El océano dormido | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Cuento para dormir: el océano dormido 🐋 · 2) Sonidos del mar para dormir – Cuento infantil · 3) Viaje tranquilo bajo el mar – Cuento
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; texto «BUENAS NOCHES». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### DRM-06 · Pixel apaga las luces de la ciudad
@@ -116,5 +116,5 @@
 - **Complejidad:** Media · **Coste estimado:** 18 € · **Potencial comercial:** Alto
 - **Palabras clave:** buenas noches cuento, robot para dormir
 - **Adaptación internacional:** Narración
-- **Títulos (3 alternativas):** 1) Pixel apaga las luces de la ciudad 🌙 Cuento para Dormir | LUMI DREAMS · 2) Pixel apaga las luces de la ciudad | Cuento Relajante para Niños antes de Dormir · 3) Buenas noches cuento – Pixel apaga las luces de la ciudad | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Cuento para dormir: Pixel apaga las luces 🌃 · 2) Buenas noches, robots – Cuento relajante · 3) Ritual de buenas noches con Pixel – Cuento
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo azul noche/lavanda; texto «LUCES FUERA». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).

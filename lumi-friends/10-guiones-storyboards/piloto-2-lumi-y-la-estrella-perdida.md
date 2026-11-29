@@ -188,7 +188,13 @@ TODOS:  ¡Brilla, Chispa, brilla ya,
 7. Revisión de seguridad infantil (19-politicas-licencias/checklist-publicacion.md) **antes** de exportar la versión final.
 8. Exportar a H.264 High, 1080p24, 16–20 Mbps, AAC 320 kbps 48 kHz. Nombre de archivo: `LF_ADV_001_FINAL_v01_1080p.mp4`.
 
-## 6. Miniaturas (3 alternativas)
+## 6. Títulos (revisados con /yt-package)
+1. Lumi y la estrella perdida ⭐ Cuento animado
+2. Una estrella cae en el bosque – Cuento para niños
+3. Cómo devolver una estrella al cielo: cuento
+Texto de la miniatura: **¡UNA ESTRELLA!**
+
+## 6b. Miniaturas (3 alternativas)
 1. Lumi agachado mirando a Chispa con su brillo cálido bajo la hoja; texto «¡UNA ESTRELLA!»; fondo de bosque al crepúsculo.
 2. Los cuatro en la cima con Chispa en el columpio y el cielo estrellado; título «La estrella perdida».
 3. Chispa sonriendo y brillando, primer plano; logotipo pequeño, sin texto.
@@ -201,7 +207,7 @@ Una estrellita llamada Chispa cae en el Bosque Musical y ha perdido su brillo. �
 ✨ Valor: empatía y cooperación.
 👨‍👩‍👧 Para familias: preguntad después «¿cómo ayudó cada amigo a Chispa?».
 
-LUMI & FRIENDS: un mundo de música, magia y aventuras.
+Lumi y el Valle Luminoso: un mundo de música, magia y aventuras.
 Contenido original creado con dirección creativa humana y herramientas de IA, revisado íntegramente por una persona antes de publicarse.
 ```
 

@@ -32,8 +32,8 @@
 - **Complejidad:** Alta · **Coste estimado:** 45 € · **Potencial comercial:** Muy alto: define la marca
 - **Palabras clave:** cuentos animados para niños, estrella perdida, aventuras infantiles
 - **Adaptación internacional:** Poco diálogo; doblar 18 frases
-- **Títulos (3 alternativas):** 1) Lumi y la estrella perdida | Cuentos Animados para Niños | LUMI & FRIENDS · 2) Lumi y la estrella perdida ✨ Aventura con Lumi y sus amigos · 3) Cuentos animados para niños: Lumi y la estrella perdida | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Lumi y la estrella perdida ⭐ Cuento animado · 2) Una estrella cae en el bosque – Cuento para niños · 3) Cómo devolver una estrella al cielo: cuento
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¡UNA ESTRELLA!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-02 · El misterio del xilófono silencioso
@@ -50,8 +50,8 @@
 - **Complejidad:** Media · **Coste estimado:** 35 € · **Potencial comercial:** Alto
 - **Palabras clave:** misterio para niños, cuento del bosque, respeto animales
 - **Adaptación internacional:** Poco diálogo
-- **Títulos (3 alternativas):** 1) El misterio del xilófono silencioso | Cuentos Animados para Niños | LUMI & FRIENDS · 2) El misterio del xilófono silencioso ✨ Aventura con Lumi y sus amigos · 3) Misterio para niños: El misterio del xilófono silencioso | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) El misterio del xilófono silencioso 🎶 Cuento · 2) ¿Por qué no suena el xilófono? Cuento animado · 3) Un misterio en el Bosque Musical – Cuento
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¿QUÉ PASA?». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-03 · El libro que se escapó
@@ -68,8 +68,8 @@
 - **Complejidad:** Media · **Coste estimado:** 38 € · **Potencial comercial:** Alto: educadores
 - **Palabras clave:** letras para niños, abecedario, cuento biblioteca
 - **Adaptación internacional:** Requiere adaptar las letras por idioma
-- **Títulos (3 alternativas):** 1) El libro que se escapó | Cuentos Animados para Niños | LUMI & FRIENDS · 2) El libro que se escapó ✨ Aventura con Lumi y sus amigos · 3) Letras para niños: El libro que se escapó | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) El libro que se escapó 📖 Cuento de letras · 2) Las letras se escapan del libro – Cuento animado · 3) Aprende las letras con Lumi – Cuento
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¡A, B, C!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-04 · El invento que no funcionaba
@@ -86,8 +86,8 @@
 - **Complejidad:** Media · **Coste estimado:** 32 € · **Potencial comercial:** Alto
 - **Palabras clave:** cuento sobre la frustración, perseverancia niños, robots
 - **Adaptación internacional:** Muy visual
-- **Títulos (3 alternativas):** 1) El invento que no funcionaba | Cuentos Animados para Niños | LUMI & FRIENDS · 2) El invento que no funcionaba ✨ Aventura con Lumi y sus amigos · 3) Cuento sobre la frustración: El invento que no funcionaba | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) El invento que no funcionaba 🤖 Cuento · 2) Pixel falla 3 veces: cuento sobre la frustración · 3) Equivocarse está bien – Cuento para niños
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¡OTRA VEZ!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-05 · Bombo y la tortita gigante
@@ -104,8 +104,8 @@
 - **Complejidad:** Media · **Coste estimado:** 34 € · **Potencial comercial:** Alto: humor de Bombo
 - **Palabras clave:** cuento compartir, cocina para niños, panda divertido
 - **Adaptación internacional:** Sin apenas diálogo
-- **Títulos (3 alternativas):** 1) Bombo y la tortita gigante | Cuentos Animados para Niños | LUMI & FRIENDS · 2) Bombo y la tortita gigante ✨ Aventura con Lumi y sus amigos · 3) Cuento compartir: Bombo y la tortita gigante | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Bombo y la tortita gigante 🥞 Cuento animado · 2) La tortita más grande del mundo – Cuento · 3) Compartir es divertido: cuento con Bombo
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¡GIGANTE!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-06 · El tren sin colores
@@ -122,8 +122,8 @@
 - **Complejidad:** Media · **Coste estimado:** 36 € · **Potencial comercial:** Alto: educativo
 - **Palabras clave:** mezclar colores niños, colores primarios, tren infantil
 - **Adaptación internacional:** Muy visual
-- **Títulos (3 alternativas):** 1) El tren sin colores | Cuentos Animados para Niños | LUMI & FRIENDS · 2) El tren sin colores ✨ Aventura con Lumi y sus amigos · 3) Mezclar colores niños: El tren sin colores | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) El tren sin colores: mezclar 3 colores 🎨 · 2) Cómo mezclar colores – Cuento animado · 3) Rojo y amarillo, ¿qué color sale? Cuento
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¿QUÉ COLOR?». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-07 · El huevo del Valle de los Dinosaurios
@@ -140,8 +140,8 @@
 - **Complejidad:** Alta (criaturas extra) · **Coste estimado:** 48 € · **Potencial comercial:** Muy alto: dinosaurios
 - **Palabras clave:** dinosaurios para niños, huevo de dinosaurio, cuento
 - **Adaptación internacional:** Poco diálogo
-- **Títulos (3 alternativas):** 1) El huevo del Valle de los Dinosaurios | Cuentos Animados para Niños | LUMI & FRIENDS · 2) El huevo del Valle de los Dinosaurios ✨ Aventura con Lumi y sus amigos · 3) Dinosaurios para niños: El huevo del Valle de los Dinosaurios | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) El huevo de dinosaurio 🦕 Cuento animado · 2) ¿De quién es este huevo? Cuento de dinosaurios · 3) Nace un bebé dinosaurio – Cuento para niños
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¿DE QUIÉN?». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-08 · Nuba y el mapa de las nubes
@@ -158,8 +158,8 @@
 - **Complejidad:** Media · **Coste estimado:** 36 € · **Potencial comercial:** Medio-alto
 - **Palabras clave:** cuento sobre la timidez, formas de las nubes, autoestima niños
 - **Adaptación internacional:** Medio
-- **Títulos (3 alternativas):** 1) Nuba y el mapa de las nubes | Cuentos Animados para Niños | LUMI & FRIENDS · 2) Nuba y el mapa de las nubes ✨ Aventura con Lumi y sus amigos · 3) Cuento sobre la timidez: Nuba y el mapa de las nubes | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Nuba y el mapa de las nubes ☁️ Cuento · 2) Perdidos en las nubes – Cuento sobre la timidez · 3) Formas en las nubes con Nuba – Cuento
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¡MI MAPA!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-09 · El faro del Océano Brillante
@@ -176,8 +176,8 @@
 - **Complejidad:** Alta (agua) · **Coste estimado:** 46 € · **Potencial comercial:** Alto
 - **Palabras clave:** cuento del mar para niños, faro, bioluminiscencia
 - **Adaptación internacional:** Poco diálogo
-- **Títulos (3 alternativas):** 1) El faro del Océano Brillante | Cuentos Animados para Niños | LUMI & FRIENDS · 2) El faro del Océano Brillante ✨ Aventura con Lumi y sus amigos · 3) Cuento del mar para niños: El faro del Océano Brillante | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) El faro del Océano Brillante 🌊 Cuento · 2) Peces que brillan en la noche – Cuento animado · 3) Ayudar a los barquitos: cuento del mar
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¡LUZ!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-10 · La sombra de Lumi
@@ -194,8 +194,8 @@
 - **Complejidad:** Baja · **Coste estimado:** 28 € · **Potencial comercial:** Alto
 - **Palabras clave:** miedo a la oscuridad niños, sombras para niños, cuento
 - **Adaptación internacional:** Medio
-- **Títulos (3 alternativas):** 1) La sombra de Lumi | Cuentos Animados para Niños | LUMI & FRIENDS · 2) La sombra de Lumi ✨ Aventura con Lumi y sus amigos · 3) Miedo a la oscuridad niños: La sombra de Lumi | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) La sombra de Lumi: cuento sobre el miedo · 2) ¿Quién es esa sombra? Cuento para niños · 3) Juegos de sombras con Lumi – Cuento
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¿QUÉ ES ESO?». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-11 · El reloj musical se paró
@@ -212,8 +212,8 @@
 - **Complejidad:** Media-alta · **Coste estimado:** 40 € · **Potencial comercial:** Alto: rutinas
 - **Palabras clave:** partes del día niños, rutinas, robots
 - **Adaptación internacional:** Medio
-- **Títulos (3 alternativas):** 1) El reloj musical se paró | Cuentos Animados para Niños | LUMI & FRIENDS · 2) El reloj musical se paró ✨ Aventura con Lumi y sus amigos · 3) Partes del día niños: El reloj musical se paró | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) El reloj musical se paró ⏰ Cuento de rutinas · 2) Mañana, tarde y noche – Cuento para niños · 3) ¿Qué hora es? Cuento en la Ciudad de los Robots
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¿QUÉ HORA ES?». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
 
 ---
 ### ADV-12 · El día que Pixel se quedó sin batería
@@ -230,5 +230,5 @@
 - **Complejidad:** Baja · **Coste estimado:** 28 € · **Potencial comercial:** Medio-alto (puente con DREAMS)
 - **Palabras clave:** cuento sobre descansar, cuidar amigos, robot
 - **Adaptación internacional:** Poco diálogo
-- **Títulos (3 alternativas):** 1) El día que Pixel se quedó sin batería | Cuentos Animados para Niños | LUMI & FRIENDS · 2) El día que Pixel se quedó sin batería ✨ Aventura con Lumi y sus amigos · 3) Cuento sobre descansar: El día que Pixel se quedó sin batería | Lumi & Friends
-- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; 3 palabras máx. / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).
+- **Títulos (3 alternativas):** 1) Pixel se queda sin batería 🔋 Cuento · 2) Descansar está bien – Cuento para niños · 3) Cuidar a un amigo cansado: cuento animado
+- **Miniatura (3 alternativas):** A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo turquesa; texto «¡A RECARGAR!». / B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas. / C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo).

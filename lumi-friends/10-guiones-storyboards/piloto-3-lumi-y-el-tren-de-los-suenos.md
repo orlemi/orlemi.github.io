@@ -106,7 +106,13 @@ Canción «El mundo de los sueños» (n.º 19 del catálogo) + ambiente original
 
 **Nota sobre la ESC. 5 (canción):** las 16 secuencias de planos de la canción se generan como planos de 10–11 s con movimiento mínimo (flores que se mecen, estrellas que derivan, columpio). Se pueden reutilizar fondos con *parallax* en el editor (capas separadas de nubes y estrellas), lo que reduce el coste de vídeo IA un 50–60 %.
 
-## 6. Miniaturas (3 alternativas)
+## 6. Títulos (revisados con /yt-package)
+1. Cuento para dormir: el tren de los sueños 🌙
+2. Lumi y el tren de los sueños – 10 minutos
+3. Cuento relajante para dormir, niños de 3 a 6 años
+Texto de la miniatura: **A DORMIR**
+
+## 6b. Miniaturas (3 alternativas)
 1. Lumi con los ojos entrecerrados en la ventana del tren de luz; luna; texto «A DORMIR 🌙».
 2. El tren de los sueños entre nubes bajo la luna; título «El tren de los sueños».
 3. Lumi en el columpio de la luna a contraluz, sin texto; etiqueta LUMI DREAMS.
@@ -119,7 +125,7 @@ Lumi no se puede dormir… hasta que un tren de luz le invita a un viaje tranqui
 🌙 Incluye una pequeña respiración guiada.
 👨‍👩‍👧 Nota para familias: contenido de relajación pensado como parte de una rutina; no sustituye el consejo profesional sobre el sueño.
 
-LUMI & FRIENDS: un mundo de música, magia y aventuras.
+Lumi y el Valle Luminoso: un mundo de música, magia y aventuras.
 Contenido original creado con dirección creativa humana y herramientas de IA, revisado íntegramente por una persona antes de publicarse.
 ```
 

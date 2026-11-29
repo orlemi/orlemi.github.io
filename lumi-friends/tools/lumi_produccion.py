@@ -74,11 +74,11 @@ def metadatos(eid):
     kws = [k.strip() for k in ep['kw'].split(',')]
     lista = {'MUSIC': 'LUMI MUSIC', 'ADVENTURES': 'LUMI ADVENTURES', 'DREAMS': 'LUMI DREAMS'}[ep['coleccion']]
     sufijo = {'MUSIC': 'Canciones Infantiles', 'ADVENTURES': 'Cuentos Animados para Niños', 'DREAMS': 'Cuento para Dormir'}[ep['coleccion']]
-    out = dict(titulo=f"{ep['titulo']} | {sufijo} | LUMI & FRIENDS"[:100],
-               descripcion=f"{ep['sinopsis']}\n\nLUMI & FRIENDS: un mundo de música, magia y aventuras con Lumi, Nuba, Bombo y Pixel.\n"
+    out = dict(titulo=(ep.get('titulo_yt') or f"{ep['titulo']} – {sufijo}")[:100], miniatura_texto=ep.get('miniatura_txt', ''),
+               descripcion=f"{ep['sinopsis']}\n\nLumi y el Valle Luminoso: un mundo de música, magia y aventuras con Lumi, Nuba, Bombo y Pixel.\n"
                            f"Contenido original creado con dirección creativa humana y herramientas de IA, revisado íntegramente por una persona antes de publicarse.\n\n"
-                           f"📚 Más en la lista {lista}\n#{slug(kws[0]).replace('-', '')} #lumiandfriends",
-               etiquetas=kws + ['lumi and friends', 'canciones infantiles', 'dibujos animados para niños'],
+                           f"📚 Más en la lista {lista}\n#{slug(kws[0]).replace('-', '')} #valleluminoso",
+               etiquetas=kws + ['valle luminoso', 'canciones infantiles', 'dibujos animados para niños'],
                audiencia='Creado para niños', idioma='es', lista=lista)
     p = os.path.join(d, '09_metadatos', 'youtube.json'); json.dump(out, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(json.dumps(out, ensure_ascii=False, indent=1))

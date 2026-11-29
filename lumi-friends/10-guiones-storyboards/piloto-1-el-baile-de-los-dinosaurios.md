@@ -159,7 +159,13 @@ Ficha musical completa: `09-canciones/canciones-originales.md` → canción n.º
 7. Revisión de seguridad infantil (19-politicas-licencias/checklist-publicacion.md) **antes** de exportar la versión final.
 8. Exportar a H.264 High, 1080p24, 16–20 Mbps, AAC 320 kbps 48 kHz. Nombre de archivo: `LF_MUS_001_FINAL_v01_1080p.mp4`.
 
-## 6. Miniaturas (3 alternativas)
+## 6. Títulos (revisados con /yt-package)
+1. Canción de dinosaurios: 3 pasos para bailar 🦕
+2. El baile de los dinosaurios – Canción para niños
+3. Baila como un dinosaurio – Canción infantil
+Texto de la miniatura: **¡A BAILAR!**
+
+## 6b. Miniaturas (3 alternativas)
 1. Lumi y Trici bailando, primer plano, Lumi con cara de alegría; texto «¡A BAILAR!»; fondo amarillo-naranja con helechos.
 2. Plano general de los 7 personajes bailando en el valle; título «El baile de los dinosaurios» en 2 líneas.
 3. Bombo sentado dentro de la huella gigante, riendo; texto «¿DE QUIÉN ES?»; Ptera arriba.
@@ -172,7 +178,7 @@ Plantilla base: `03-identidad-visual/svg/miniatura-plantilla-music.svg` (sustitu
 🦕 Pasos: el pisotón de Trici, el estiramiento de Lonchi y el vuelo de Ptera.
 👨‍👩‍👧 Para familias y educadores: perfecta para pausas activas en casa o en clase.
 
-LUMI & FRIENDS: un mundo de música, magia y aventuras.
+Lumi y el Valle Luminoso: un mundo de música, magia y aventuras.
 Contenido original creado con dirección creativa humana y herramientas de IA, revisado íntegramente por una persona antes de publicarse.
 ```
 

@@ -5,7 +5,7 @@ Uso:  python3 lumi-friends/tools/build_docs.py
 import csv, datetime as dt, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from catalog_songs import SONGS, PILOT1_LYRICS
-from catalog_season import MUSIC_SONGS, MUSIC_EXTRA, ADVENTURES, DREAMS
+from catalog_season import MUSIC_SONGS, MUSIC_EXTRA, ADVENTURES, DREAMS, TITLES
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 P = lambda *a: os.path.join(ROOT, *a)
@@ -18,7 +18,7 @@ def w(path, text):
 
 # ---------------- 09 · Canciones ----------------
 out = ["# 09 · Canciones originales (20)\n",
-       "> Letras y concepto musical **originales** escritos para LUMI & FRIENDS. Las progresiones armónicas son combinaciones de uso común "
+       "> Letras y concepto musical **originales** escritos para Lumi y el Valle Luminoso. Las progresiones armónicas son combinaciones de uso común "
        "(no protegibles por sí solas); la identidad está en la melodía, el ritmo, la letra y el arreglo. **Antes de distribuir** cada canción: "
        "comprueba que la herramienta usada concede derechos comerciales en tu plan, guarda la prueba (captura + fecha) y no uses nombres de artistas en los prompts.\n",
        "> Los prompts musicales están en inglés porque las herramientas musicales suelen responder mejor así. Pega **tu letra** en el campo de letra (modo personalizado) para que la canción sea la que hemos escrito.\n",
@@ -75,22 +75,11 @@ for i, a in enumerate(ADVENTURES, 1): season.append(dict(a, id=f"ADV-{i:02d}", c
 for i, d in enumerate(DREAMS, 1): season.append(dict(d, id=f"DRM-{i:02d}", coleccion="DREAMS", publico="3–6 años, momento de antes de dormir"))
 
 def titles(e):
-    t, k = e['titulo'], e['kw'].split(',')[0].strip()
-    if e['coleccion'] == 'MUSIC':
-        return [f"{t} 🎵 Canciones Infantiles | LUMI & FRIENDS",
-                f"{k[:1].upper()+k[1:]} – ¡{t}! | Lumi & Friends",
-                f"{t} | Canta y baila con Lumi, Nuba, Bombo y Pixel"]
-    if e['coleccion'] == 'ADVENTURES':
-        return [f"{t} | Cuentos Animados para Niños | LUMI & FRIENDS",
-                f"{t} ✨ Aventura con Lumi y sus amigos",
-                f"{k[:1].upper()+k[1:]}: {t} | Lumi & Friends"]
-    return [f"{t} 🌙 Cuento para Dormir | LUMI DREAMS",
-            f"{t} | Cuento Relajante para Niños antes de Dormir",
-            f"{k[:1].upper()+k[1:]} – {t} | Lumi & Friends"]
+    return list(TITLES[e['id']][0])
 
 def thumbs(e):
     c = COLOR[e['coleccion']]
-    return [f"A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo {c}; 3 palabras máx.",
+    return [f"A · Primer plano del protagonista con expresión clara + objeto clave del episodio; fondo {c}; texto «{TITLES[e['id']][1]}».",
             f"B · Grupo en el escenario principal, plano general amplio; etiqueta de colección; título en 2 líneas.",
             f"C · Momento emocional (reacción) en plano medio; texto mínimo o sin texto (solo logotipo)."]
 
@@ -126,12 +115,13 @@ for col, folder, name in [("MUSIC", "06-lumi-music", "LUMI MUSIC"), ("ADVENTURES
 
 # ---------------- 13 · SEO: títulos y miniaturas ----------------
 o = ["# 13 · Títulos, miniaturas y SEO por vídeo\n",
-     "Reglas: título ≤ 70 caracteres visibles, tema buscado al principio, sin nombres de franquicias ajenas, sin MAYÚSCULAS completas, máx. 1 emoji. "
+     "Reglas: título ≤ 60 caracteres (corte de escritorio), tema buscado al principio, un número cuando sea natural, sin «|» ni nombre del canal (YouTube ya lo muestra), sin nombres de franquicias ajenas, máx. 1 emoji. El texto de la miniatura (≤ 3 palabras) no repite el título. "
      "La miniatura debe **representar fielmente** el vídeo. Probar variantes con «Probar y comparar» de YouTube cuando esté disponible para el canal.\n",
-     "| ID | Título A | Título B | Título C |\n|---|---|---|---|"]
-o += [f"| {e['id']} | {e['titulos'][0]} | {e['titulos'][1]} | {e['titulos'][2]} |" for e in season]
-o.append("\n## Plantilla de descripción (español)\n```\n{TÍTULO} — {SINOPSIS EN 1–2 FRASES}\n\n🎵 En este vídeo: {QUÉ APRENDEN / DISFRUTAN}\n👨‍👩‍👧 Para familias y educadores: {CONSEJO DE USO: p. ej. «úsala en la rutina de la mañana»}\n\nLUMI & FRIENDS: un mundo de música, magia y aventuras con Lumi, Nuba, Bombo y Pixel.\nContenido original creado con dirección creativa humana y herramientas de IA, revisado íntegramente por una persona antes de publicarse.\n\n📚 Más: lista {COLECCIÓN}\n#cancionesinfantiles #{TEMA} #lumiandfriends\n```\n")
-o.append("## Plantilla de descripción (inglés)\n```\n{TITLE} — {SYNOPSIS}\n\n🎵 In this video: {LEARNING}\n👨‍👩‍👧 For parents & teachers: {TIP}\n\nLUMI & FRIENDS: a world of music, magic and adventures with Lumi, Nuba, Bombo and Pixel.\nOriginal content made with human creative direction and AI tools, fully reviewed by a person before publishing.\n```\n")
+     "Revisados con la skill /yt-package (29-11-2026): todos ≤ 60 caracteres; el corte de móvil (~40) conserva siempre el tema buscado.\n",
+     "| ID | Título A (recomendado) | Título B | Título C | Texto miniatura |\n|---|---|---|---|---|"]
+o += [f"| {e['id']} | {e['titulos'][0]} | {e['titulos'][1]} | {e['titulos'][2]} | {TITLES[e['id']][1]} |".replace(' | |', ' | |') for e in season]
+o.append("\n## Plantilla de descripción (español)\n```\n{TÍTULO} — {SINOPSIS EN 1–2 FRASES}\n\n🎵 En este vídeo: {QUÉ APRENDEN / DISFRUTAN}\n👨‍👩‍👧 Para familias y educadores: {CONSEJO DE USO: p. ej. «úsala en la rutina de la mañana»}\n\nLumi y el Valle Luminoso: un mundo de música, magia y aventuras con Lumi, Nuba, Bombo y Pixel.\nContenido original creado con dirección creativa humana y herramientas de IA, revisado íntegramente por una persona antes de publicarse.\n\n📚 Más: lista {COLECCIÓN}\n#cancionesinfantiles #{TEMA} #valleluminoso\n```\n")
+o.append("## Plantilla de descripción (inglés)\n```\n{TITLE} — {SYNOPSIS}\n\n🎵 In this video: {LEARNING}\n👨‍👩‍👧 For parents & teachers: {TIP}\n\nLumi & Glow Valley: a world of music, magic and adventures with Lumi, Nuba, Bombo and Pixel.\nOriginal content made with human creative direction and AI tools, fully reviewed by a person before publishing.\n```\n")
 w(P('13-miniaturas-seo', 'titulos-miniaturas-seo.md'), "\n".join(o))
 
 # ---------------- 18 · Calendario editorial (90 días + estacional) ----------------
@@ -156,8 +146,8 @@ with open(P('18-calendario', 'calendario-editorial.csv'), 'w', newline='', encod
 
 # ---------------- 17 · Datos semilla del dashboard ----------------
 seed = dict(
-  brand="LUMI & FRIENDS", generated=dt.date.today().isoformat(),
-  episodes=[dict(id=e['id'], coleccion=e['coleccion'], titulo=e['titulo'], dur=e['dur'], estado="Idea", coste_est=e['coste'],
+  brand="Lumi y el Valle Luminoso", generated=dt.date.today().isoformat(),
+  episodes=[dict(id=e['id'], coleccion=e['coleccion'], titulo=e['titulo'], dur=e['dur'], estado="Idea", titulo_yt=TITLES[e['id']][0][0], miniatura_txt=TITLES[e['id']][1], coste_est=e['coste'],
                  coste_real=0, horas=0, creditos=0, views=0, subs=0, retencion=0, ctr=0, ingresos=0, fecha_pub="",
                  seguridad=False, licencias=False, sinopsis=e['sinopsis'], kw=e['kw']) for e in season],
   songs=[dict(n=s['n'], titulo=s['titulo'], col=s['col'], tempo=s['tempo'], tono=s['tono'], dur=s['duracion'], estado="Letra escrita",

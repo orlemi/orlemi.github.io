@@ -6,6 +6,8 @@ import csv, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from pilots_data import PILOTS, CHAR_BLOCK, STYLE, NEG
 from catalog_songs import PILOT1_LYRICS
+from catalog_season import TITLES
+PILOT_ID = {1: 'MUS-02', 2: 'ADV-01', 3: 'DRM-01'}
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 P = lambda *a: os.path.join(ROOT, *a)
@@ -128,9 +130,11 @@ for n, p in PILOTS.items():
             3: ["Short 1 (45 s): respiración de las nubes (ESC. 3), versión autónoma.",
                 "Short 2 (50 s): Lumi en el columpio de la luna + estrofa de la canción.",
                 "Recomendación: DREAMS no se promociona de forma agresiva con Shorts; el Short invita al vídeo largo para la rutina de la noche."]}[n]
-    o += ["## 6. Miniaturas (3 alternativas)", *[f"{i+1}. {x}" for i, x in enumerate(th)],
+    tt, tx = TITLES[PILOT_ID[n]]
+    o += ["## 6. Títulos (revisados con /yt-package)", *[f"{i+1}. {x}" for i, x in enumerate(tt)], f"Texto de la miniatura: **{tx}**", "",
+          "## 6b. Miniaturas (3 alternativas)", *[f"{i+1}. {x}" for i, x in enumerate(th)],
           "Plantilla base: `03-identidad-visual/svg/miniatura-plantilla-" + {1: "music", 2: "adventures", 3: "dreams"}[n] + ".svg` (sustituir los personajes 2D por los renders 3D del episodio).", "",
-          "## 7. Descripción para YouTube (español)", "```", desc, "", "LUMI & FRIENDS: un mundo de música, magia y aventuras.",
+          "## 7. Descripción para YouTube (español)", "```", desc, "", "Lumi y el Valle Luminoso: un mundo de música, magia y aventuras.",
           "Contenido original creado con dirección creativa humana y herramientas de IA, revisado íntegramente por una persona antes de publicarse.", "```", "",
           "## 8. Adaptaciones verticales (9:16)", *[f"- {x}" for x in vert],
           "- Reencuadre: las zonas seguras de los Shorts dejan libres los 250 px inferiores y los 120 px superiores. Recolocar los personajes en el tercio central.", ""]
