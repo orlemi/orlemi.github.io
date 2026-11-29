@@ -13,7 +13,7 @@ Ya existen canales de YouTube llamados «Lumi & Friends», **uno de ellos con un
 | 1 | [01-investigacion](01-investigacion/investigacion-mercado.md) | Mercado, 30 referencias, normativa, validación de las 3 líneas, conflicto de nombre · `competidores.csv` | ✅ (cifras de los competidores pequeños: completar a mano) |
 | 2 | [02-estrategia](02-estrategia/estrategia-empresarial.md) | Modelo de negocio, plan de 90 días, criterios de continuar o abandonar, crecimiento, internacionalización y riesgos | ✅ |
 | 3 | [03-identidad-visual](03-identidad-visual/manual-de-marca.md) | Manual, logotipos, isotipo, banner, perfil, miniaturas, paleta, tipografías (OFL), mapa · SVG editables + PNG | ✅ |
-| 4 | [04-personajes](04-personajes/biblia-de-personajes.md) | Biblia visual, fichas, proporciones, prompts maestros, sistema de consistencia, hojas de expresiones | ✅ (renders 3D: pendientes, herramienta externa) |
+| 4 | [04-personajes](04-personajes/biblia-de-personajes.md) | Biblia visual, fichas, proporciones, prompts maestros, sistema de consistencia, hojas de expresiones + [primeros renders 3D (Canva)](04-personajes/renders-canva/README.md) | ✅ (IRM limpias en fondo neutro: pendientes) |
 | 5 | [05-universo](05-universo/valle-luminoso.md) | Valle Luminoso: 14 localizaciones, reglas, secundarios y prompts | ✅ |
 | 6–8 | [06](06-lumi-music/temporada-1.md) · [07](07-lumi-adventures/temporada-1.md) · [08](08-lumi-dreams/temporada-1.md) | Temporada 1: 30 conceptos con todos los campos pedidos | ✅ |
 | 9 | [09-canciones](09-canciones/canciones-originales.md) | 20 canciones originales: letra, estructura, tonalidad, progresión, instrumentación, prompt y videoclip | ✅ |
@@ -49,7 +49,7 @@ bash lumi-friends/tools/build_all.sh
 El catálogo vive en `tools/catalog_songs.py`, `tools/catalog_season.py` y `tools/pilots_data.py`. Al editarlos se regeneran documentos, prompts, storyboards y datos del dashboard.
 
 ## Qué no se ha hecho en esta sesión (y por qué)
-- **Imágenes 3D, vídeo y másteres de audio:** no hay herramientas de generación 3D, vídeo ni música disponibles aquí. Se entregan los prompts, MIDI, guiones y especificaciones para producirlos fuera.
+- **Imágenes 3D:** se han generado 4 renders de personajes y 2 imágenes clave con Canva hasta agotar la cuota de créditos de la cuenta. **Vídeo y másteres de audio:** no hay herramientas de generación de vídeo ni de música disponibles aquí. Se entregan los prompts, MIDI, guiones y especificaciones para producirlos fuera.
 - **Verificar los canales competidores en YouTube directamente:** la red de este entorno bloquea youtube.com. Los datos proceden de agregadores públicos con fuente citada.
 - **Comprobar marcas en EUIPO, OEPM o USPTO:** requiere búsqueda manual en sus portales (enlaces en 01).
 - **Crear el canal o publicar:** se hace desde tu cuenta; nunca compartas contraseñas ni códigos.
