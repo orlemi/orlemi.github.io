@@ -25,5 +25,5 @@
   <text x="4" y="6" font-family="Fredoka" font-weight="700" font-size="150" fill="#121C38" opacity=".35" letter-spacing="4">LUMI</text>
   <text x="0" y="0" font-family="Fredoka" font-weight="700" font-size="150" fill="#FFF1D9" letter-spacing="4">LUMI</text>
   <path transform="translate(318 -122) scale(2.1)" d="M0 -10 L2.9 -3.1 10 -3.1 4.3 1.4 6.5 8.5 0 4.3 -6.5 8.5 -4.3 1.4 -10 -3.1 -2.9 -3.1 Z" fill="#FFC94D" opacity="1"/>
-  <text x="6" y="74" font-family="Fredoka" font-weight="600" font-size="58" fill="#7FE0D6" letter-spacing="10">&amp; FRIENDS</text>
+  <text x="6" y="70" font-family="Fredoka" font-weight="600" font-size="37" fill="#7FE0D6" letter-spacing="1">y el Valle Luminoso</text>
 </g></svg>

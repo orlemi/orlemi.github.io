@@ -170,7 +170,7 @@ function wordmark(x, y, s = 1, onDark = false) {
   <text x="4" y="6" font-family="Fredoka" font-weight="700" font-size="150" fill="${shadow}" opacity=".35" letter-spacing="4">LUMI</text>
   <text x="0" y="0" font-family="Fredoka" font-weight="700" font-size="150" fill="${main}" letter-spacing="4">LUMI</text>
   ${star(318, -122, 2.1)}
-  <text x="6" y="74" font-family="Fredoka" font-weight="600" font-size="58" fill="${sub}" letter-spacing="10">&amp; FRIENDS</text>
+  <text x="6" y="70" font-family="Fredoka" font-weight="600" font-size="37" fill="${sub}" letter-spacing="1">y el Valle Luminoso</text>
 </g>`;
 }
 const svgDoc = (w, h, body, bg = '') => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><style>${fontCSS()}</style>${bg}${body}</svg>`;
@@ -183,7 +183,7 @@ assets['logo-principal'] = [760, 420, svgDoc(760, 420, `${place(lumi, 20, 40, 1.
 assets['logo-principal-oscuro'] = [760, 420, svgDoc(760, 420, `${place(lumi, 20, 40, 1.35, 'happy')}${wordmark(290, 250, 1, true)}`, `<rect width="760" height="420" rx="40" fill="${C.night}"/>`)];
 assets['logo-secundario-horizontal'] = [1400, 240, svgDoc(1400, 240, `
   <text x="30" y="160" font-family="Fredoka" font-weight="700" font-size="150" fill="${C.orange}">LUMI</text>
-  <text x="440" y="160" font-family="Fredoka" font-weight="600" font-size="110" fill="${C.turq}">&amp; FRIENDS</text>${star(408, 52, 2.3)}`)];
+  <text x="440" y="160" font-family="Fredoka" font-weight="600" font-size="80" fill="${C.turq}">y el Valle Luminoso</text>${star(408, 52, 2.3)}`)];
 assets['isotipo'] = [600, 600, svgDoc(600, 600, `
   <circle cx="300" cy="300" r="290" fill="${C.turq}"/><circle cx="300" cy="300" r="262" fill="${C.cream}"/>
   <g transform="translate(110 70) scale(1.9)"><clipPath id="hc"><rect x="0" y="0" width="200" height="168"/></clipPath><g clip-path="url(#hc)">${lumi('happy')}</g></g>
@@ -219,7 +219,7 @@ assets['personajes-lineup'] = [1600, 760, svgDoc(1600, 760, `
   ${[0, 1, 2, 3, 4].map(i => `<line x1="40" x2="1560" y1="${640 - i * 120}" y2="${640 - i * 120}" stroke="${C.creamShade}" stroke-width="2" stroke-dasharray="8 8"/>`).join('')}
   ${place(lumi, 70, 120, 2, 'neutral')}${place(nuba, 450, 124, 2, 'neutral')}${place(bombo, 830, 128, 2, 'neutral')}${place(pixel, 1210, 136, 2, 'neutral')}
   ${['LUMI · zorro', 'NUBA · coneja', 'BOMBO · panda', 'PIXEL · robot'].map((t, i) => `<text x="${270 + i * 380}" y="700" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="40" fill="${C.ink}">${t}</text>`).join('')}
-  <text x="40" y="60" font-family="Nunito" font-weight="800" font-size="30" fill="${C.ink}">LUMI &amp; FRIENDS — Escala relativa oficial (vista frontal, pose neutra)</text>`)];
+  <text x="40" y="60" font-family="Nunito" font-weight="800" font-size="30" fill="${C.ink}">Lumi y el Valle Luminoso — Escala relativa oficial (vista frontal, pose neutra)</text>`)];
 
 // Hojas de expresiones por personaje
 for (const [name, fn] of Object.entries(CHARS)) {
@@ -271,7 +271,7 @@ assets['mapa-valle-luminoso'] = [1440, 900, svgDoc(1440, 900, `
   ${[[1120, 300], [1200, 330], [1270, 300]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="60" ry="26" fill="#fff"/>`).join('')}
   ${places.map(([x, y, n, c]) => `<g><circle cx="${x}" cy="${y}" r="16" fill="${c}" stroke="#fff" stroke-width="5"/><text x="${x}" y="${y + 44}" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="24" fill="${C.ink}" stroke="#fff" stroke-width="6" paint-order="stroke">${n}</text></g>`).join('')}
   <text x="40" y="70" font-family="Fredoka" font-weight="700" font-size="52" fill="${C.ink}">Valle Luminoso</text>
-  <text x="40" y="110" font-family="Nunito" font-weight="600" font-size="24" fill="${C.ink}">Mapa de referencia del universo LUMI &amp; FRIENDS</text>`)];
+  <text x="40" y="110" font-family="Nunito" font-weight="600" font-size="24" fill="${C.ink}">Mapa de referencia del universo de Lumi</text>`)];
 
 // Paleta
 const pal = [['Naranja Lumi', C.orange], ['Crema', C.cream], ['Turquesa', C.turq], ['Lavanda', C.lavender], ['Amarillo Bombo', C.yellow], ['Tinta', C.ink], ['Noche Dreams', C.night], ['Oro estrella', C.gold], ['Hoja', C.leaf], ['Cielo', C.sky]];

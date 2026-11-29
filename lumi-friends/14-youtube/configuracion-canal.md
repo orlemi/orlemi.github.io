@@ -1,5 +1,7 @@
 # 14 · Configuración del canal de YouTube (instrucciones para hacerlo tú)
 
+> **Actualización (29-11-2026):** nombre decidido: **Lumi y el Valle Luminoso**. Los textos finales y el procedimiento con Claude Desktop están en [`kit-creacion-canal.md`](kit-creacion-canal.md), que sustituye a los textos de este documento.
+
 > No tengo acceso autorizado a tu cuenta de YouTube y no lo necesito: **nunca compartas contraseñas ni códigos de verificación**. Sigue estos pasos desde YouTube Studio.
 
 ## 0. Antes de crear el canal: el nombre

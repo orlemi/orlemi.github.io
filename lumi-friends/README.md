@@ -4,8 +4,8 @@ Propiedad intelectual infantil original (3–6 años): cuatro amigos (**Lumi**, 
 
 ![Banner](03-identidad-visual/png/youtube-banner-2560x1440.png)
 
-## ⚠️ Decisión pendiente antes de invertir
-Ya existen canales de YouTube llamados «Lumi & Friends», **uno de ellos con un zorro 3D**. `LUMI & FRIENDS` se usa aquí como nombre de trabajo. Las alternativas y los pasos de verificación están en [01-investigacion](01-investigacion/investigacion-mercado.md#1-alerta-prioritaria-conflicto-con-el-nombre-lumi--friends). Hasta decidir: **sin registro de marca, sin dominio y sin merchandising**.
+## Nombre del canal: «Lumi y el Valle Luminoso»
+«Lumi & Friends» ya lo usan otros canales (uno con un zorro 3D), así que el canal público se llama **Lumi y el Valle Luminoso** (internacional: *Lumi & Glow Valley*). En una búsqueda web no aparecieron conflictos; falta confirmarlo en EUIPO/OEPM antes de registrar la marca. «LUMI & FRIENDS» se mantiene como nombre interno del proyecto. Kit para crear el canal: [14-youtube/kit-creacion-canal.md](14-youtube/kit-creacion-canal.md).
 
 ## Estructura de entregables
 | # | Carpeta | Contenido | Estado |
