@@ -1,0 +1,392 @@
+{
+ "id": "dreams-01",
+ "pilar": "dreams",
+ "titulo": "El bosque de las luciérnagas dormilonas",
+ "idioma": "es",
+ "duracion_objetivo_seg": 540,
+ "tema": "Calmarse y dormir con respiración lenta y una nana",
+ "valor": "Calma y transición al sueño (sin afirmaciones médicas): respirar despacito y cuidar a quien tiene sueño",
+ "consejo_familias": "Ponlo en la rutina de antes de dormir, con luz baja y volumen suave. Puedes respirar con los personajes: aire por la nariz, y soltarlo despacito.",
+ "ritmo": {
+  "palabras_por_seg": 1.3,
+  "pausa_escena_seg": 8
+ },
+ "voz": {
+  "narradora": "Susurro cálido y lento, español neutro; sin picos de volumen",
+  "lumi": "Susurro infantil suave",
+  "nuba": "Susurro dulce y tranquilo"
+ },
+ "musica": {
+  "estilo": "Nana instrumental muy lenta, arpa, celesta y cuerdas suaves, 60 BPM, sin percusión, sin picos, loopable",
+  "duracion_seg": 538
+ },
+ "escenas": [
+  {
+   "id": "E01",
+   "texto_narrador": "Es de noche en el Valle Luminoso. La luna está redonda y suave, y las casitas ya tienen sus luces apagadas. Todo está en silencio.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "calma",
+   "duracion_estimada_seg": 28,
+   "prompt_visual_consistente": "Wide establishing shot of a quiet village valley at night, round houses with mushroom roofs, full soft moon, deep blue sky with gentle stars, still and peaceful, no characters",
+   "notas_musica_sfx": "Música ambiental lenta que entra en fundido; grillos muy suaves",
+   "imagen": "IMG01",
+   "personajes_en_escena": [],
+   "capitulo": "Una noche tranquila"
+  },
+  {
+   "id": "E02",
+   "texto_narrador": "Bombo duerme con su peto amarillo y ronca muy bajito. Pixel descansa con la pantalla tenue, como una lucecita de noche. Pero Lumi… Lumi no tiene sueño.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "ternura",
+   "duracion_estimada_seg": 29,
+   "prompt_visual_consistente": "Cozy round bedroom at night seen from the window: BOMBO asleep on a big cushion in his yellow dungarees, PIXEL resting in the corner with its screen face glowing very dimly, dim warm night-light",
+   "notas_musica_sfx": "Ronquido suave de Bombo (muy bajo); pitido digital casi inaudible de Pixel",
+   "imagen": "IMG02",
+   "personajes_en_escena": [
+    "bombo",
+    "pixel"
+   ]
+  },
+  {
+   "id": "E03",
+   "texto_narrador": "Nuba… yo no puedo dormir.",
+   "personaje_que_habla": "Lumi",
+   "emocion": "susurro",
+   "duracion_estimada_seg": 12,
+   "prompt_visual_consistente": "Medium shot of LUMI sitting up in bed beside an open window at night whispering to NUBA who peeks in at the window, calm faces, moonlight on their fur, lavender and blue tones",
+   "notas_musica_sfx": "Murmullo de brisa suave",
+   "imagen": "IMG03",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ],
+   "capitulo": "Lumi no puede dormir"
+  },
+  {
+   "id": "E04",
+   "texto_narrador": "Yo tampoco, Lumi. Mira por la ventana. Esta noche el bosque está muy oscuro. ¿Dónde están las luciérnagas?",
+   "personaje_que_habla": "Nuba",
+   "emocion": "dulzura",
+   "duracion_estimada_seg": 22,
+   "prompt_visual_consistente": "Same moonlit window scene, NUBA pointing gently toward a dark forest in the distance, LUMI looking curious and calm",
+   "notas_musica_sfx": "Brisa suave; sin música nueva",
+   "imagen": "IMG03",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E05",
+   "texto_narrador": "Vamos a mirar. Pero muy despacito.",
+   "personaje_que_habla": "Lumi",
+   "emocion": "curiosidad",
+   "duracion_estimada_seg": 13,
+   "prompt_visual_consistente": "LUMI and NUBA walking side by side on a soft moonlit path out of the village, relaxed and slow, tall grass swaying gently",
+   "notas_musica_sfx": "Pasos suaves sobre hierba",
+   "imagen": "IMG04",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E06",
+   "texto_narrador": "Lumi y Nuba caminan por el sendero. Un paso. Otro paso. Sin prisa y sin ruido. La luna las acompaña.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "calma",
+   "duracion_estimada_seg": 24,
+   "prompt_visual_consistente": "Wide shot of LUMI and NUBA on a moonlit path toward a forest, long gentle shadows, soft blue night, stars above",
+   "notas_musica_sfx": "Música: entra una nana instrumental lenta (arpa y celesta)",
+   "imagen": "IMG04",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ],
+   "capitulo": "Camino al bosque"
+  },
+  {
+   "id": "E07",
+   "texto_narrador": "Al llegar, los árboles son altos y suaves, como grandes abrazos. El aire huele a hierba fresca. Pero el bosque está en penumbra.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "asombro tranquilo",
+   "duracion_estimada_seg": 26,
+   "prompt_visual_consistente": "LUMI and NUBA at the edge of a tall gentle forest at night, rounded trees like soft hugs, dim bluish light, welcoming and not scary",
+   "notas_musica_sfx": "Viento muy suave entre las hojas",
+   "imagen": "IMG05",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E08",
+   "texto_narrador": "Entre las hojas, ven unas lucecitas muy pequeñitas. Son las luciérnagas. Pero esta noche sus luces parpadean muy poquito. Las luciérnagas bostezan. ¡Aaaah! Tienen mucho sueño, pero no saben cómo dormirse.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "ternura",
+   "duracion_estimada_seg": 32,
+   "prompt_visual_consistente": "Close shot of a cluster of tiny sleepy fireflies on big leaves, small warm golden glows dimming softly, LUMI and NUBA kneeling nearby watching with gentle smiles, very soft golden light on deep blue",
+   "notas_musica_sfx": "Bostezos diminutos de luciérnaga (sfx muy suave); campanita lejana",
+   "imagen": "IMG06",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ],
+   "capitulo": "Las luciérnagas dormilonas"
+  },
+  {
+   "id": "E09",
+   "texto_narrador": "Quizá necesiten ayuda. ¿Les enseñamos lo que hacemos nosotros para dormir?",
+   "personaje_que_habla": "Nuba",
+   "emocion": "dulzura",
+   "duracion_estimada_seg": 17,
+   "prompt_visual_consistente": "Same firefly cluster scene, NUBA turning to LUMI with a kind soft smile",
+   "notas_musica_sfx": "Silencio con música de fondo muy baja",
+   "imagen": "IMG06",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E10",
+   "texto_narrador": "Primero, respirar muy despacito. Como si olieras una flor. Y luego, soplas muy suave, como una velita pequeñita.",
+   "personaje_que_habla": "Lumi",
+   "emocion": "susurro",
+   "duracion_estimada_seg": 22,
+   "prompt_visual_consistente": "LUMI and NUBA sitting calmly on the grass with closed eyes breathing slowly, a few fireflies floating around them, soft golden glow, peaceful",
+   "notas_musica_sfx": "Música lenta; respiración suave de fondo",
+   "imagen": "IMG07",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ],
+   "capitulo": "Respirar despacito"
+  },
+  {
+   "id": "E11",
+   "texto_narrador": "Lumi y Nuba respiran juntas. Aire por la nariz… uno, dos, tres. Y fuera, despacito… uno, dos, tres. Otra vez. Aire por la nariz… uno, dos, tres. Y fuera, despacito… uno, dos, tres.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "calma",
+   "duracion_estimada_seg": 34,
+   "prompt_visual_consistente": "Same calm breathing scene, tiny golden light particles drifting slowly, very still",
+   "notas_musica_sfx": "Respiración muy suave acompasada; sin música nueva",
+   "imagen": "IMG07",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E12",
+   "texto_narrador": "Las luciérnagas lo intentan. Respiran con ellas. Sus lucecitas suben y bajan, suben y bajan, como una ola tranquila.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "ternura",
+   "duracion_estimada_seg": 23,
+   "prompt_visual_consistente": "Fireflies' small lights rising and falling in a gentle wave rhythm around LUMI and NUBA, dim golden glows",
+   "notas_musica_sfx": "Música: arpa lenta; brillo suave de celesta",
+   "imagen": "IMG07",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E13",
+   "texto_narrador": "Ahora vamos a cantarles bajito.",
+   "personaje_que_habla": "Nuba",
+   "emocion": "susurro",
+   "duracion_estimada_seg": 12,
+   "prompt_visual_consistente": "NUBA whispering with a gentle smile, LUMI beside her, fireflies listening on leaves in the background, moonbeams through branches",
+   "notas_musica_sfx": "Silencio breve antes de la nana",
+   "imagen": "IMG08",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ],
+   "capitulo": "La nana"
+  },
+  {
+   "id": "E14",
+   "texto_narrador": "Lumi y Nuba cantan con voz de susurro. Luna, lunita, ya llegó la noche. Cierra tus ojitos, sin ruido, sin prisa. Luna, lunita, el bosque ya duerme. Duerme tú también, despacito, muy suave.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "calma",
+   "duracion_estimada_seg": 34,
+   "prompt_visual_consistente": "LUMI and NUBA singing a lullaby in whispers under moonbeams, eyes half closed, fireflies swaying slowly",
+   "notas_musica_sfx": "Nana vocal muy suave y lenta (susurrada), con arpa y celesta",
+   "imagen": "IMG08",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E15",
+   "texto_narrador": "Una luciérnaga cierra los ojitos. Su luz se hace pequeñita, pequeñita, y se apaga como un suspiro.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "ternura",
+   "duracion_estimada_seg": 22,
+   "prompt_visual_consistente": "Close-up of a single tiny firefly on a leaf closing its eyes, its golden glow fading softly, LUMI and NUBA watching in the soft background",
+   "notas_musica_sfx": "Suspiro suave; campanita lejana",
+   "imagen": "IMG09",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ],
+   "capitulo": "Una a una"
+  },
+  {
+   "id": "E16",
+   "texto_narrador": "Luego otra. Y otra más. Una a una, las luciérnagas se van quedando dormidas sobre las hojas, como si las hojas fueran camitas verdes.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "calma",
+   "duracion_estimada_seg": 27,
+   "prompt_visual_consistente": "Many fireflies asleep on big green leaves like tiny beds, golden glows dimming gently, LUMI and NUBA smiling quietly",
+   "notas_musica_sfx": "Música casi en silencio; brisa suave",
+   "imagen": "IMG09",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E17",
+   "texto_narrador": "Mira, Lumi. Ya casi están todas dormidas.",
+   "personaje_que_habla": "Nuba",
+   "emocion": "susurro",
+   "duracion_estimada_seg": 14,
+   "prompt_visual_consistente": "NUBA whispering to LUMI with a soft smile, a few last fireflies glowing very faintly",
+   "notas_musica_sfx": "Silencio",
+   "imagen": "IMG09",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E18",
+   "texto_narrador": "Entonces, el cielo se llena de estrellas. Las estrellas encienden su luz para cuidar el bosque mientras las luciérnagas duermen.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "asombro tranquilo",
+   "duracion_estimada_seg": 24,
+   "prompt_visual_consistente": "Wide shot of the forest at night with a sky full of gentle golden stars shining over sleeping fireflies, LUMI and NUBA small in the foreground looking up with calm wonder, deep blue and lavender",
+   "notas_musica_sfx": "Música: la nana vuelve instrumental, un poco más abierta",
+   "imagen": "IMG10",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ],
+   "capitulo": "Las estrellas cuidan el bosque"
+  },
+  {
+   "id": "E19",
+   "texto_narrador": "Aaaah… Ahora a mí también me pesan los ojitos.",
+   "personaje_que_habla": "Lumi",
+   "emocion": "sueño",
+   "duracion_estimada_seg": 15,
+   "prompt_visual_consistente": "LUMI yawning softly with a sleepy smile, NUBA beside her also drowsy, soft moonlight",
+   "notas_musica_sfx": "Bostezo suave de Lumi",
+   "imagen": "IMG11",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ],
+   "capitulo": "Hora de volver"
+  },
+  {
+   "id": "E20",
+   "texto_narrador": "Volvamos a casa, despacito.",
+   "personaje_que_habla": "Nuba",
+   "emocion": "dulzura",
+   "duracion_estimada_seg": 12,
+   "prompt_visual_consistente": "NUBA taking LUMI's paw gently, both turning toward the path home, calm",
+   "notas_musica_sfx": "Música suave",
+   "imagen": "IMG11",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E21",
+   "texto_narrador": "El camino de vuelta es tranquilo. La luna las acompaña. El bosque respira despacito. Y las estrellas cuidan de todos.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "calma",
+   "duracion_estimada_seg": 24,
+   "prompt_visual_consistente": "Wide shot of LUMI and NUBA walking home along the moonlit path, the sleeping forest behind them glowing faintly, stars above, village lights off ahead",
+   "notas_musica_sfx": "Pasos muy suaves; música lenta",
+   "imagen": "IMG12",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba"
+   ]
+  },
+  {
+   "id": "E22",
+   "texto_narrador": "Lumi se acuesta en su camita y se acomoda. Respira por la nariz… uno, dos, tres. Y suelta el aire… uno, dos, tres.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "calma",
+   "duracion_estimada_seg": 26,
+   "prompt_visual_consistente": "LUMI tucked in bed with a soft blanket, eyes closing, peaceful face, window with moon and stars, very dim warm night-light",
+   "notas_musica_sfx": "Respiración muy suave; música casi inaudible",
+   "imagen": "IMG13",
+   "personajes_en_escena": [
+    "lumi"
+   ],
+   "capitulo": "Buenas noches"
+  },
+  {
+   "id": "E23",
+   "texto_narrador": "Mientras el bosque duerme y las estrellas brillan, Lumi cierra sus ojitos. Y poco a poco, se queda dormida.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "ternura",
+   "duracion_estimada_seg": 23,
+   "prompt_visual_consistente": "Close shot of LUMI asleep smiling gently, moonlight on her face, blanket rising and falling slowly",
+   "notas_musica_sfx": "Música se apaga muy despacio",
+   "imagen": "IMG13",
+   "personajes_en_escena": [
+    "lumi"
+   ]
+  },
+  {
+   "id": "E24",
+   "texto_narrador": "Buenas noches, Lumi. Buenas noches, Nuba. Buenas noches, luciérnagas dormilonas. Buenas noches a ti también. Que tengas dulces sueños.",
+   "personaje_que_habla": "Narradora",
+   "emocion": "ternura",
+   "duracion_estimada_seg": 23,
+   "prompt_visual_consistente": "Final wide shot of the Glow Valley at night, the round houses glowing faintly, LUMI NUBA BOMBO and PIXEL asleep in their windows, gentle stars and moon, very still",
+   "notas_musica_sfx": "Última nota de celesta; silencio y fundido a azul noche",
+   "imagen": "IMG14",
+   "personajes_en_escena": [
+    "lumi",
+    "nuba",
+    "bombo",
+    "pixel"
+   ]
+  }
+ ],
+ "metadata": {
+  "titulos": [
+   "Cuento para dormir: el bosque de las luciérnagas 🌙",
+   "Cuento relajante para niños: luciérnagas dormilonas",
+   "Cuento para dormir niños de 3 a 6 años con Lumi",
+   "Respira y duerme: cuento de luciérnagas y estrellas",
+   "Cuento de buenas noches: Lumi y las luciérnagas"
+  ],
+  "intro_descripcion": "Cuento para dormir: el bosque de las luciérnagas dormilonas — Lumi no puede dormir y, con Nuba, descubre que las luciérnagas del bosque tampoco. Juntas aprenden a respirar despacito, cantan una nana y ven cómo las luces se van apagando, una a una, mientras las estrellas cuidan el bosque.\n\n🌙 Un cuento tranquilo, con voz suave, música lenta y luz de luna, para niños de 3 a 6 años.",
+  "tags": [
+   "cuento para dormir",
+   "cuentos para dormir niños",
+   "cuento relajante",
+   "cuentos infantiles",
+   "nana para dormir",
+   "cuento de buenas noches",
+   "luciérnagas",
+   "respirar para dormir niños",
+   "cuentos cortos para niños",
+   "valle luminoso",
+   "lumi",
+   "preescolar"
+  ]
+ }
+}

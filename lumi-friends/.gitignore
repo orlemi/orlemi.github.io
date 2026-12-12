@@ -3,3 +3,8 @@ __pycache__/
 produccion/**/*.mp4
 produccion/**/*.mov
 produccion/**/*.wav
+
+# Pipeline de producción (archivos generados)
+output/*/*.mp4
+output/*/_tmp/
+__pycache__/

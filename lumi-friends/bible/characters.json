@@ -1,0 +1,117 @@
+{
+ "version": "1.0",
+ "fuente": "04-personajes/biblia-de-personajes.md (prompts maestros copiados literalmente)",
+ "estilo_global": "high-end 3D animated feature film style, original character design, soft rounded shapes, premium plush and fabric textures, soft cinematic lighting, sharp focus, no text, no logos, mitten hands without fingers",
+ "negativos": "no text, no watermark, no extra fingers, no deformed limbs, no realistic animal anatomy, no sharp teeth, no scary expression, no flashing lights, no franchise characters, no clothing changes",
+ "consistencia": {
+  "regla": "Usar SIEMPRE la imagen de referencia del personaje como referencia de imagen en cada generación y pegar su prompt_base literal. No parafrasear.",
+  "seed": {
+   "valor": null,
+   "nota": "Fijar una seed solo si la herramienta la admite (p. ej. Nano Banana 2.1 en Higgsfield). Anotarla aquí al aprobar una imagen."
+  },
+  "checklist_8_puntos": [
+   "silueta",
+   "color de pelaje/cuerpo",
+   "accesorio fijo",
+   "forma de ojos",
+   "manos sin dedos",
+   "proporción cabeza/cuerpo",
+   "expresión adecuada",
+   "sin elementos nuevos"
+  ]
+ },
+ "personajes": [
+  {
+   "id": "lumi",
+   "nombre": "Lumi",
+   "especie": "zorro rojo bebé (estilizado)",
+   "rol": "Protagonista curioso y amable; descubre y motiva",
+   "personalidad": "Curioso, amable, valiente. Debilidad: impaciente. En DREAMS es la que 'no puede dormir' y aprende a calmarse.",
+   "paleta": {
+    "pelaje": "#FF8A3D",
+    "crema": "#FFF1D9",
+    "patas": "#E8692A",
+    "panuelo": "#22B8B0"
+   },
+   "accesorio_fijo": "pañuelo turquesa anudado a SU izquierda (derecha de cámara)",
+   "voz": {
+    "direccion": "Infantil cálida, clara y suave. En DREAMS: casi susurrada, lenta, sonriente. Español neutro.",
+    "id_preferido": null,
+    "nota": "Elegir y fijar tras escuchar las previews; guardar aquí el id y no cambiarlo."
+   },
+   "frase_recurrente": "¡Vamos a descubrirlo! (en DREAMS: «Despacito»)",
+   "referencia_imagen": "04-personajes/irm-borradores/LF_CHR_LUMI_IRM_BORRADOR_v01.jpeg",
+   "prompt_base": "LUMI, a small cute baby fox character, chibi proportions (head 50% of height), bright orange fur (#FF8A3D), cream muzzle, chest and tail tip, very large pointed ears with rounded tips and pale cream inner ears, three-point fur tuft on forehead, big oval dark navy eyes with two white highlights, small dark nose, soft rosy cheeks, mitten-like paws without visible fingers, a turquoise cotton neckerchief (#22B8B0) knotted on its left side, big fluffy teardrop tail, premium plush-like short fur, soft rounded shapes, warm friendly expression, high-end 3D animated feature film style, original character design"
+  },
+  {
+   "id": "nuba",
+   "nombre": "Nuba",
+   "especie": "coneja blanca",
+   "rol": "Compañera tierna, empática y observadora; encuentra la pista",
+   "personalidad": "Calmada, observadora, empática. Debilidad: tímida.",
+   "paleta": {
+    "pelaje": "#FFFFFF",
+    "sombras": "#ECE6F5",
+    "lavanda": "#B9A3E3",
+    "nariz": "#F48FB1",
+    "ojos": "#3D3366"
+   },
+   "accesorio_fijo": "pinza de estrella lavanda, bufanda fina lavanda y mochila lavanda",
+   "voz": {
+    "direccion": "Dulce, tranquila y un poco más aguda que Lumi; susurro cálido en DREAMS. Español neutro.",
+    "id_preferido": null,
+    "nota": "Elegir y fijar tras escuchar las previews."
+   },
+   "frase_recurrente": "«Mira con calma.»",
+   "referencia_imagen": "04-personajes/irm-borradores/LF_CHR_NUBA_IRM_BORRADOR_v01.jpeg",
+   "prompt_base": "NUBA, a small cute white bunny character, chibi proportions, soft white fur with cool lavender shading, very long upright ears with lavender inner ears (left ear slightly tilted outward), round face, big oval deep purple eyes with two white highlights, tiny pink nose, rosy cheeks, mitten-like paws, a lavender star hair clip near the top of her head, thin lavender scarf collar, a lavender canvas backpack with lighter lavender straps, fluffy cotton tail, calm curious expression, high-end 3D animated feature film style, original character design"
+  },
+  {
+   "id": "bombo",
+   "nombre": "Bombo",
+   "especie": "panda gigante bebé",
+   "rol": "Amigo entusiasta y musical que marca el ritmo; aporta humor y el abrazo final",
+   "personalidad": "Alegre, divertido, golosón. Debilidad: despistado. En DREAMS aparece dormido, roncando suave.",
+   "paleta": {
+    "blanco": "#FFFFFF",
+    "negro_suave": "#33304D",
+    "peto": "#FFD23F",
+    "bolsillo": "#F0B31A",
+    "botones": "#E8692A"
+   },
+   "accesorio_fijo": "peto amarillo con bolsillo y dos botones naranjas",
+   "voz": {
+    "direccion": "Cálida, grave suave y redonda; ritmo musical. En DREAMS solo ronquidos suaves, sin diálogo.",
+    "id_preferido": null,
+    "nota": "Elegir y fijar tras escuchar las previews."
+   },
+   "frase_recurrente": "«¡Otra vez!»",
+   "referencia_imagen": "04-personajes/irm-borradores/LF_CHR_BOMBO_IRM_BORRADOR_v01.jpeg",
+   "prompt_base": "BOMBO, a small round cute baby panda character, chibi proportions, the roundest and widest of the group, fluffy white fur with soft charcoal-purple (#33304D) ears, teardrop eye patches tilted outward, arms and feet, big friendly eyes inside the patches with white highlights, small dark nose, rosy cheeks, mitten-like paws, wearing bright yellow (#FFD23F) dungarees with a darker yellow front pocket and two small orange buttons, joyful goofy expression, high-end 3D animated feature film style, original character design"
+  },
+  {
+   "id": "pixel",
+   "nombre": "Pixel",
+   "especie": "robot pequeño",
+   "rol": "Compañero ingenioso y juguetón; explica cómo funcionan las cosas",
+   "personalidad": "Ingenioso, juguetón, literal. Debilidad: se queda sin batería. En DREAMS está en 'modo descanso' (pantalla tenue).",
+   "paleta": {
+    "carcasa": "#22B8B0",
+    "articulaciones": "#138A85",
+    "manos": "#7FE0D6",
+    "pantalla": "#0F2840",
+    "rasgos": "#7FF5E8",
+    "antena": "#FFC94D"
+   },
+   "accesorio_fijo": "cabeza-pantalla ancha con ojos y sonrisa cian, antena con bola dorada y corazón dorado en el pecho",
+   "voz": {
+    "direccion": "Clara, suave y ligeramente digital sin ser metálica ni estridente. En DREAMS: pitidos muy bajos opcionales.",
+    "id_preferido": null,
+    "nota": "Elegir y fijar tras escuchar las previews."
+   },
+   "frase_recurrente": "«Procesando… ¡idea!»",
+   "referencia_imagen": "04-personajes/irm-borradores/LF_CHR_PIXEL_IRM_BORRADOR_v01.jpeg",
+   "prompt_base": "PIXEL, a small friendly robot character, chibi proportions, glossy-matte turquoise (#22B8B0) toy-like plastic body shaped like a rounded capsule, wide rounded TV-like head with a dark navy screen face showing simple glowing cyan eyes and smile, small side ear-bolts, a thin antenna with a softly glowing golden ball, light turquoise round hands, a light panel on its chest with a small golden heart, short stubby legs, cheerful curious expression, high-end 3D animated feature film style, original character design, no text"
+  }
+ ]
+}
